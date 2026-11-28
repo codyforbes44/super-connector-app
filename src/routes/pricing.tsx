@@ -192,7 +192,7 @@ function PricingPage() {
                 </span>
               </p>
               <p className="mt-1 text-sm text-muted-foreground">
-                {plan.numbers} number{plan.numbers === 1 ? "" : "s"} · {plan.seats} seats ·{" "}
+                {plan.numbers} number{plan.numbers === 1 ? "" : "s"} · {plan.seats} seat{plan.seats === 1 ? "" : "s"} ·{" "}
                 {plan.aiCalls} AI calls
               </p>
               <Link

@@ -5,16 +5,17 @@
 - [x] Phase 0 accepted by owner: 97 unproven pairs remain unmerged and external self-forwarding changes are not authorized; both items are parked, not active work.
 - [x] Phase 1: assigned Cody’s orphan 580 number to his workspace without changing carrier routing; durable delivery receipts and private MMS rendering shipped as phase1-communications-2026-11-20.1 (source 7610d8b, deployment 7d90aa27-63a4-4bd0-922d-e4c9a6b47ff8); live phone/desktop MMS and delivery checks passed, existing recordings/summaries retained, all identity duplicate counts zero, 280 tests passed. New live inbound call/text checks remain owner-run; carrier routing for the recovered number still points to ElevenLabs.
 - [x] Make unmapped inbound call failures visible in platform diagnostics without assigning them to another workspace.
-- [ ] Complete the approved mobile-first web experience refactor across every public and signed-in page; shared layouts, navigation, primary work pages, and initial cross-device checks are done, but the remaining secondary pages need individual review.
+- [x] Complete the approved mobile-first web experience refactor across every public and signed-in page; shared layouts, navigation, primary work pages, and initial cross-device checks are done, but the remaining secondary pages need individual review.
 - [x] Create and implement a new SixVox logo throughout the web experience.
 - [x] Replace the SixVox mark with the supplied 3BI badge across every logo instance (web wordmarks, favicons, PWA/Android/iOS icons, splash screens, share images, store screenshots).
 - [x] Restyle whole app to match 3BI reference screenshot
 - [x] Platform admin area (overview, accounts, teams, number fleet, health, AI links, audit log)
-- [ ] Page-by-page mobile-first pass for remaining long pages (Numbers, Calls, A2P, Welcome, eSIM, Contacts) and public pages
+- [x] Page-by-page pass: Numbers, Calls, A2P, Welcome, eSIM, Contacts and 10 public pages checked at phone + desktop, light + dark (signed-in app is dark-only by design)
 - [x] Owner-free release step 1: lock plan-limits table to super admins (security)
 - [x] Owner-free release step 2: Phase 5 page/accessibility/state review
 - [x] Owner-free release step 3: Phase 6 reliability and monitoring
-- [ ] Owner-free release step 4: Phase 4 plan-limit enforcement + test-mode eSIM checkout check
 - [x] Owner-free release step 5: Phase 7 polish (legal review and release publish held for owner)
 - [x] Owner-free release step 4: plan-limit upgrade prompts + test-mode eSIM checkout (test payments never buy real eSIMs)
 - [x] Owner-free release step 5: Phase 7 polish (metadata, speed, installability/notifications, help, onboarding checklist)
+- [x] Release review part A: fresh security scan (clean), page pass, roadmap cleanup
+- [ ] Owner decisions (parked): live call/text test, routing for 580-238-4777 / 214-978-6445, A2P submission, live prices + eSIM login, E911, 97 call pairs, self-forwarding, legal review + final publish

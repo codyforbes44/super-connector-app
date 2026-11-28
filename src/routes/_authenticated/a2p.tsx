@@ -22,7 +22,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useBootstrap } from "@/hooks/useBootstrap";
 import { a2pStatus, submitBrand, submitBusinessProfile, submitCampaign } from "@/lib/a2p.functions";
 import { A2P_FEE_SCHEDULE, type A2pPath } from "@/lib/a2p-fees";
-import { errorMessage } from "@/lib/format";
+import { errorMessage, formatPhone } from "@/lib/format";
 import { listMessagingServices, refreshMessagingReadiness } from "@/lib/twilio.functions";
 import { toastError } from "@/lib/toast-error";
 
@@ -317,26 +317,30 @@ function A2pScreen() {
               {numberRows.map((n) => (
                 <li key={n.phoneNumber} className="space-y-0.5 py-2 text-sm">
                   <div className="flex items-center justify-between gap-2">
-                    <span className="tabular">{n.phoneNumber}</span>
+                    <span className="tabular">{formatPhone(n.phoneNumber)}</span>
                     <span
                       className={
                         n.ready
-                          ? "text-[0.7rem] font-medium text-success"
-                          : "text-[0.7rem] text-muted-foreground"
+                          ? "text-xs font-medium text-success"
+                          : "text-xs text-muted-foreground"
                       }
                     >
                       {n.ready ? "Can text" : "Can't text yet"}
                     </span>
                   </div>
                   {n.ready ? null : (
-                    <p className="text-[0.7rem] text-muted-foreground">{readinessReason(n)}</p>
+                    <p className="text-xs text-muted-foreground">{readinessReason(n)}</p>
                   )}
                 </li>
               ))}
             </ul>
           ) : (
             <p className="text-xs text-muted-foreground">
-              {readiness.isError ? errorMessage(readiness.error) : "No numbers checked yet."}
+              {readiness.isError
+                ? errorMessage(readiness.error)
+                : readiness.isFetching
+                  ? "Checking your numbers…"
+                  : "No numbers checked yet."}
             </p>
           )}
         </div>
@@ -358,7 +362,7 @@ function A2pScreen() {
         ) : null}
         {s?.ready ? (
           <p className="glass-panel rounded-2xl p-3 text-xs text-success">
-            Approved \u2014 {s.numbersInPool} number{s.numbersInPool === 1 ? "" : "s"} can text US
+            Approved — {s.numbersInPool} number{s.numbersInPool === 1 ? "" : "s"} can text US
             phones.
           </p>
         ) : null}
