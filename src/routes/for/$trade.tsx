@@ -125,8 +125,7 @@ function TradeLanding() {
             <ComingSoonBadge flag="missedCallTextBack" />
           </li>
           <li>
-            Calls are only recorded if you turn on transcription for a line, and callers hear a
-            recording notice first.
+            Calls are only recorded if you turn on transcription for a line. No announcement is played, so let callers know when you record.
           </li>
         </ul>
         <E911Disclosure className="mt-4 text-sm leading-relaxed text-muted-foreground" />

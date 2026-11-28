@@ -60,8 +60,7 @@ function HowItWorksPage() {
           Keep the number. Change what happens when you can't answer.
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-          Calls are only recorded if you turn on transcription for a line, and callers hear a
-          recording notice first.
+          Calls are only recorded if you turn on transcription for a line. No announcement is played, so let callers know when you record.
         </p>
         <Link
           to="/auth"

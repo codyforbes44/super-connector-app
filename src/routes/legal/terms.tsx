@@ -49,8 +49,7 @@ function Terms() {
 
       <h2 id="recording">Call recording</h2>
       <p>
-        Calls are only recorded if you turn on transcription for a line, and callers hear a
-        recording notice first. Voicemail a caller leaves is stored so you can play it back. You are
+        Calls are only recorded if you turn on transcription for a line. No announcement is played, so let callers know when you record. Voicemail a caller leaves is stored so you can play it back. You are
         responsible for using recording in a way that follows the law where you and the caller are.
       </p>
 
@@ -83,11 +82,9 @@ function Terms() {
 
       <h2>Recording</h2>
       <p>
-        Live call recording is off for each line until you turn it on. When it is on, every party
-        hears a recording notice before recording starts. Voicemail always plays that notice. The AI
+        Live call recording is off for each line until you turn it on. SixVox does not play a recording announcement. The AI
         receptionist identifies itself as an automated assistant on calls it answers. You are
-        responsible for using recording in line with the law that applies to your business. SixVox
-        applies the notice on every recorded leg, including in one-party-consent states.
+        responsible for using recording in line with the law that applies to your business. Where the law requires every party to consent, you must give callers notice yourself.
       </p>
 
       <h2>Messages and AI calls</h2>

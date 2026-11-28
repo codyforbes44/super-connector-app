@@ -14,7 +14,7 @@ export function composeAiFirstMessage(custom: string | null | undefined, record:
     .replace(AI_IDENTITY, "")
     .replace(/\s+/g, " ")
     .trim();
-  const identity = base ? `${AI_IDENTITY} ${base}` : AI_IDENTITY;
-  if (!record) return identity;
-  return `${identity} ${RECORDING_CONSENT}`;
+  // No spoken recording announcement (owner decision); `record` kept for callers.
+  void record;
+  return base ? `${AI_IDENTITY} ${base}` : AI_IDENTITY;
 }

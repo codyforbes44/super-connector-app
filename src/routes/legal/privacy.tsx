@@ -21,10 +21,7 @@ function Privacy() {
         business communications you send and receive through SixVox (call metadata, messages,
         voicemail recordings and their transcripts, and live call recordings when recording is
         turned on for a line), the contacts you save, the emergency service address you register for
-        a number, and technical data such as device type and push notification tokens. Call
-        recording is off for each line until you turn it on. When it is on, everyone on the call
-        hears a recording notice before recording starts, including voicemail and the AI
-        receptionist. Voicemail a caller chooses to leave is also stored.
+        a number, and technical data such as device type and push notification tokens. Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded. Voicemail a caller chooses to leave is also stored.
       </p>
 
       <h2>Emergency calling</h2>
@@ -39,12 +36,7 @@ function Privacy() {
       <h2>Call recording</h2>
       <p>
         Recording of live calls is off until an admin turns it on for that line. Voicemail is always
-        recorded. When a live call is recorded, SixVox plays “This call may be recorded and
-        transcribed for note taking” to every party before the recording starts, including inbound
-        calls, outbound calls, and the AI receptionist. The assistant&apos;s first message
-        identifies it as an automated assistant, and includes the recording notice when that line
-        records calls. SixVox uses this all-party notice everywhere, including one-party-consent
-        states.
+        recorded. SixVox does not play a spoken recording announcement on live calls, voicemail, or AI receptionist calls. The assistant&apos;s first message identifies it as an automated assistant. You are responsible for telling callers when a call is recorded where the law requires it.
       </p>
 
       <h2>Text messages and opt-out</h2>

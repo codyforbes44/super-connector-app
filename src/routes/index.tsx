@@ -44,7 +44,7 @@ const HOME_FAQS = [
   },
   {
     q: "Are calls recorded?",
-    a: "Call recording is off for each line until you turn it on. When it is on, everyone on the call hears a recording notice before recording starts, including voicemail and the AI receptionist.",
+    a: "Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.",
   },
   {
     q: "Can I cancel any time?",
@@ -189,9 +189,7 @@ function Landing() {
             transcript on the call. You turn it on per number.
           </p>
           <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-            Call recording is off for each line until you turn it on. When it is on, everyone on the
-            call hears a recording notice before recording starts, including voicemail and the AI
-            receptionist.
+            Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.
           </p>
           <ul className="mt-4 space-y-2 text-sm">
             <li className="flex items-center gap-2">

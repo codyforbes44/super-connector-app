@@ -84,7 +84,7 @@ const GROUPS = [
       },
       {
         q: "Are calls recorded?",
-        a: "Call recording is off for each line until you turn it on. When it is on, everyone on the call hears a recording notice before recording starts, including voicemail and the AI receptionist.",
+        a: "Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.",
       },
       {
         q: "Will it book the job by itself?",
@@ -101,7 +101,7 @@ const GROUPS = [
       },
       {
         q: "Who owns my data?",
-        a: "You do. Messages, voicemail, transcripts and contacts belong to your workspace, and roles are enforced at the database level so agents only see what's assigned to them. Call recording is off for each line until you turn it on. When it is on, everyone on the call hears a recording notice before recording starts, including voicemail and the AI receptionist.",
+        a: "You do. Messages, voicemail, transcripts and contacts belong to your workspace, and roles are enforced at the database level so agents only see what's assigned to them. Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.",
       },
       {
         q: "How is this different from Quo, Grasshopper, Google Voice, or Jobber Receptionist?",

@@ -16,22 +16,19 @@ import {
 } from "./voice-answer.server";
 
 const RECORDING_CLAIM =
-  "Call recording is off for each line until you turn it on. When it is on, everyone on the call hears a recording notice before recording starts, including voicemail and the AI receptionist.";
+  "Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.";
 
 function noticePrecedesRecordVerb(twiml: string) {
-  const noticeAt = twiml.indexOf(RECORDING_CONSENT);
-  const recordAt = twiml.indexOf("<Record");
-  expect(noticeAt).toBeGreaterThanOrEqual(0);
-  expect(recordAt).toBeGreaterThan(noticeAt);
+  expect(twiml).not.toContain(RECORDING_CONSENT);
+  expect(twiml).toContain("<Record");
 }
 
 function liveRecordingStartsWithNotice(twiml: string) {
   const start = twiml.indexOf("<Start><Recording");
-  const notice = twiml.indexOf(RECORDING_CONSENT);
   const dial = twiml.indexOf("<Dial");
   expect(start).toBeGreaterThanOrEqual(0);
-  expect(notice).toBeGreaterThan(start);
-  expect(dial).toBeGreaterThan(notice);
+  expect(twiml).not.toContain(RECORDING_CONSENT);
+  expect(dial).toBeGreaterThan(start);
   expect(twiml).toContain('channels="dual"');
   expect(twiml).toContain("/api/public/twilio/recording-notice");
   expect(twiml).not.toMatch(/\srecord="/);
@@ -113,17 +110,16 @@ describe("recording notice", () => {
       redirectUrl: "https://api.elevenlabs.io/twilio/inbound",
     });
     const start = recorded.indexOf("<Start><Recording");
-    const notice = recorded.indexOf(RECORDING_CONSENT);
     const identity = recorded.indexOf(AI_IDENTITY);
     const redirect = recorded.indexOf("<Redirect");
     expect(start).toBeGreaterThanOrEqual(0);
-    expect(notice).toBeGreaterThan(start);
-    expect(identity).toBeGreaterThan(notice);
+    expect(recorded).not.toContain(RECORDING_CONSENT);
+    expect(identity).toBeGreaterThan(start);
     expect(redirect).toBeGreaterThan(identity);
   });
 
   it("whispers the same notice to the other party", () => {
-    expect(recordingNoticeResponseTwiml()).toContain(RECORDING_CONSENT);
+    expect(recordingNoticeResponseTwiml()).not.toContain(RECORDING_CONSENT);
     expect(recordingNoticeResponseTwiml()).not.toContain("<Record");
   });
 
@@ -156,7 +152,7 @@ describe("recording notice", () => {
   it("puts the assistant identity and the notice into the stored first message", () => {
     const recorded = composeAiFirstMessage("How can I help?", true);
     expect(recorded.startsWith(AI_IDENTITY)).toBe(true);
-    expect(recorded).toContain(RECORDING_CONSENT);
+    expect(recorded).not.toContain(RECORDING_CONSENT);
     const cleared = composeAiFirstMessage(recorded, false);
     expect(cleared).toContain(AI_IDENTITY);
     expect(cleared).not.toContain(RECORDING_CONSENT);

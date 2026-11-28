@@ -172,4 +172,4 @@ export const POSITIONING_LINE =
 
 /** Must stay verbatim — voice-answer.test.ts checks this sentence in marketing copy. */
 export const RECORDING_CLAIM =
-  "Calls are only recorded if you turn on transcription for a line, and callers hear a recording notice first.";
+  "Calls are only recorded if you turn on transcription for a line. No announcement is played, so let callers know when you record.";

@@ -64,7 +64,7 @@ const GROUPS: Array<{
       {
         icon: PhoneCall,
         title: "Calls ring in the app",
-        body: "Answer from the app with your business caller ID. Mute, keypad, and a call timer are on the call screen. On iPhone this is the browser and web push until the native app ships. Call recording is off for each line until you turn it on. When it is on, everyone on the call hears a recording notice before recording starts, including voicemail and the AI receptionist.",
+        body: "Answer from the app with your business caller ID. Mute, keypad, and a call timer are on the call screen. On iPhone this is the browser and web push until the native app ships. Call recording is off for each line until you turn it on. SixVox does not play a recording announcement, so you are responsible for telling callers when a call is recorded.",
       },
       {
         icon: Bot,
@@ -167,8 +167,7 @@ function FeaturesPage() {
           Pick up the jobs you miss while you're working.
         </h1>
         <p className="mt-4 max-w-2xl text-base leading-relaxed text-muted-foreground">
-          Calls are only recorded if you turn on transcription for a line, and callers hear a
-          recording notice first. Anything still being built is marked coming soon.
+          Calls are only recorded if you turn on transcription for a line. No announcement is played, so let callers know when you record. Anything still being built is marked coming soon.
         </p>
       </Section>
 

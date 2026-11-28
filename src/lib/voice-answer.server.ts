@@ -35,8 +35,9 @@ export function ringbackTwiml(seconds: number = RING_SECONDS): string {
   return `<Play loop="${loops}">${escapeXml(RINGBACK_AUDIO_URL)}</Play>`;
 }
 
+/** The spoken recording announcement was removed at the owner's request; recording starts silently. */
 export function recordingNoticeTwiml(): string {
-  return `<Say voice="alice">${escapeXml(RECORDING_CONSENT)}</Say>`;
+  return "";
 }
 
 /** Whisper played to the other party when they answer a recorded call. */

@@ -81,7 +81,7 @@ A great conversation ends with the visitor's question answered and a clear next 
 - Payment links are in the app today. From a conversation, the owner can text a payment link. Stripe Connect is test mode only. The charge is created on the connected account, not on SixVox. Do not say live card payments are on.
 - Jobber is in the app today. Connect under Integrations, then create or match a client and open a request from a call thread. Connect stays off until JOBBER_CLIENT_ID and JOBBER_CLIENT_SECRET are set. Tokens stay on the server. Do not say a customer's Jobber account is already connected.
 - A2P texting registration is handled for every plan. Texts may not deliver until the carrier approves the registration.
-- Calls are only recorded if transcription is turned on for that line, and callers hear a notice first.
+- Calls are only recorded if transcription is turned on for that line. No recording announcement is played; the owner is responsible for telling callers.
 - SixVox works in the browser and as an Android app. A native iPhone app is coming soon. Do not say there is an iPhone app today.
 - People can keep an existing number by forwarding it. Porting a number in is coming soon.
 - Team and Scale add more numbers, more seats, and a shared inbox with assignment.
